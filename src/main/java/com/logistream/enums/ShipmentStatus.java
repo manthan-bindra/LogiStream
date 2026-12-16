@@ -1,0 +1,2 @@
+package com.logistream.enums;
+public enum ShipmentStatus { PENDING_ADMIN, CONFIRMED, DISPATCHED, IN_TRANSIT, DELIVERED, DELIVERY_FAILED, RETURNED, CANCELLED }
